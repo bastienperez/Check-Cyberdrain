@@ -1,4 +1,4 @@
-# ProjectX Agent Guide
+# Check (Cyberdrain) Agent Guide
 
 ## Purpose and Scope
 - Manifest V3 browser extension that detects phishing sites impersonating Microsoft 365 sign-in pages.
@@ -16,9 +16,9 @@
 - Summarize manual testing in pull request descriptions.
 
 ## Testing Expectations
-- No automated tests for the extension itself. Manually verify using the steps in [TESTING_GUIDE.md](TESTING_GUIDE.md):
+- No automated tests for the extension itself. Manually verify:
   1. Load the extension via `chrome://extensions` → **Load unpacked**.
-  2. Open `test-extension-loading.html` to confirm the service worker, content scripts, and detection engine.
+  2. Confirm the service worker, content scripts and detection engine load (service worker console in `chrome://extensions`).
   3. Exercise the popup and options pages.
 - Optional lint check: `npx eslint scripts options popup`.
 
@@ -37,4 +37,4 @@
 ## Releases and Licensing
 - Target browsers: Chromium-based (Chrome 88+).
 - Document notable changes in `CHANGELOG.md`.
-- Licensed under AGPL-3.0; see `ATTRIBUTIONS.md` for third-party assets.
+- Licensed under AGPL-3.0.
